@@ -17,13 +17,19 @@ Contact: 📧 jhossain2@albany.edu
 
 <tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
 <td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">June 2026</td>
-<td>Visited the IBM Thomas J. Watson Research Center with my PhD supervisor, Professor Chong Liu, as part of the IBM–UAlbany collaboration. We presented our research, discussed future directions with IBM researchers, and learned about IBM’s quantum computing infrastructure.</b>.
+<td>I attended the <b>64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)</b> in San Diego, California, where I presented our work, <b>“HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models”</b>. It was a wonderful opportunity to share our research with the NLP community, receive valuable feedback, attend insightful sessions, and connect with researchers from around the world.
+</td>
+</tr>
+
+<tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
+<td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">June 2026</td>
+<td>Visited the <b>IBM Thomas J. Watson Research Center</b> with my PhD supervisor, Professor Chong Liu, as part of the <b>IBM–UAlbany</b> collaboration. We presented our research, discussed future directions with IBM researchers, and learned about IBM’s quantum computing infrastructure.
 </td>
 </tr>
 
 <tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
 <td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">May 2026</td>
-<td>I am grateful to receive a travel grant award to attend ACL 2026 in San Diego. I am excited to participate in the conference and connect with brilliant researchers from the natural language processing community.</b>.
+<td>I am grateful to receive a travel grant award to attend <b>ACL 2026</b> in San Diego. I am excited to participate in the conference and connect with brilliant researchers from the natural language processing community.
 </td>
 </tr>
 
