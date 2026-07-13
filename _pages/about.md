@@ -22,6 +22,12 @@ Contact: 📧 jhossain2@albany.edu
 </tr>
 
 <tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
+<td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">July 2026</td>
+<td>I am pleased to share that I have received a <b>Graduate Teaching Assistantship (GTA)</b> offer from the Department of Computer Science at the University at Albany for the second year of my Ph.D.
+</td>
+</tr>
+
+<tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
 <td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">June 2026</td>
 <td>Visited the <b>IBM Thomas J. Watson Research Center</b> with my PhD supervisor, Professor Chong Liu, as part of the <b>IBM–UAlbany</b> collaboration. We presented our research, discussed future directions with IBM researchers, and learned about IBM’s quantum computing infrastructure.
 </td>
