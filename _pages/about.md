@@ -16,6 +16,18 @@ Contact: 📧 jhossain2@albany.edu
 <table style="border-collapse: collapse; font-size: 15px; line-height: 1.7; width:100%;">
 
 <tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
+<td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">December 2026</td>
+<td>Excited to share that our work, <b>SRLA</b>, is now available on <a href="https://arxiv.org/abs/2612.08353" target="_blank">arXiv</a>. Our research explores efficient collaborative reasoning, enabling small language models to perform complex reasoning independently while seeking guidance from larger language models only when necessary.
+</td>
+</tr>
+
+<tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
+<td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">November 2026</td>
+<td>I participated in the <b>Graduate Student Research Poster Presentation Session</b>, organized by the AI Plus Institute at the University at Albany, where I presented our research poster on <b>HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models</b>. It was a great opportunity to share our research and engage with fellow researchers.
+</td>
+</tr>
+
+<tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
 <td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">July 2026</td>
 <td>I attended the <b>64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)</b> in San Diego, California, where I presented our work, <b>“HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models”</b>. It was a wonderful opportunity to share our research with the NLP community, receive valuable feedback, attend insightful sessions, and connect with researchers from around the world.
 </td>
