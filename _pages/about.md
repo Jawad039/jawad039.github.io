@@ -17,7 +17,7 @@ Contact: 📧 jhossain2@albany.edu
 
 <tr style="border-bottom:1px solid rgba(150,150,150,0.15);">
 <td style="color:var(--global-text-color); font-weight:600; width:140px; vertical-align: top;">December 2026</td>
-<td>Excited to share that our work, <b>SRLA</b>, is now available on <a href="https://arxiv.org/abs/2612.08353" target="_blank">arXiv</a>. Our research explores efficient collaborative reasoning, enabling small language models to perform complex reasoning independently while seeking guidance from larger language models only when necessary.
+<td>Excited to share that our paper, <b>SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework (SRLA)</b>, is now available on <a href="https://arxiv.org/abs/2612.08353" target="_blank">arXiv</a>. Our research introduces a cost-efficient collaborative reasoning framework that enables small language models to perform complex reasoning independently while selectively seeking guidance from larger language models when necessary.
 </td>
 </tr>
 
